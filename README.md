@@ -4,8 +4,8 @@
 
 | Certification | Issued | Valid through |
 | --- | :---: | :---: |
-| **AWS Certified Solutions Architect – Professional** | — | — |
-| **AWS Certified Solutions Architect – Associate** | 2026.08 | 2029.08 |
+| **AWS Certified Solutions Architect – Professional** | 2026.10 | 2029.10 |
+| **AWS Certified Solutions Architect – Associate** | 2026.08 | 2029.10 |
 | **AWS Certified Cloud Practitioner** | 2026.01 | — |
 
 ### Other Certifications
