@@ -4,6 +4,7 @@
 
 | Certification | Issued | Valid through |
 | --- | :---: | :---: |
+| **[AWS Certified Developer – Associate](https://www.credly.com/badges/127a32a4-42d9-4854-ac09-53c1cda00fe1/linked_in_profile)** | 2026.11 | 2029.11 |
 | **AWS Certified Solutions Architect – Professional** | 2026.10 | 2029.10 |
 | **AWS Certified Solutions Architect – Associate** | 2026.08 | 2029.10 |
 | **AWS Certified Cloud Practitioner** | 2026.01 | — |
